@@ -1,16 +1,14 @@
-# WorkSync 🚀
-
-**AI-powered Employee Management System**
+# WorkSync : AI-powered Employee Management System**
 
 WorkSync is a full stack employee management platform designed to streamline HR workflows with the help of AI driven insights. Built as a monorepo with a React frontend, an Express/Node backend and (planned) Python AI services.
 
-## ✨ Features
+## Features
 
 - Employee records management
-- Role-based access (planned)
+- Role based access (planned)
 - AI-assisted insights and reporting (planned)
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Layer     | Technology                          |
 |-----------|--------------------------------------|
@@ -19,7 +17,7 @@ WorkSync is a full stack employee management platform designed to streamline HR 
 | AI        | Python + FastAPI *(planned)*         |
 | Database  | MongoDB                              |
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Work-Sync/
@@ -28,7 +26,7 @@ Work-Sync/
 └── ai/           # Python FastAPI service (planned)
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js (v18+)
@@ -61,7 +59,7 @@ npm run dev
 
 The frontend runs on `http://localhost:5173` and the backend on `http://localhost:5000` by default.
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please open an issue or submit a pull request.
 
@@ -70,11 +68,11 @@ Contributions are welcome! Please open an issue or submit a pull request.
 3. Commit your changes
 4. Push and open a PR
 
-## 📄 License
+<!-- ## License
 
-All rights reserved. This code is publicly visible for portfolio/demo purposes, but is not licensed for reuse, modification, or distribution without permission.
+All rights reserved. This code is publicly visible for portfolio/demo purposes, but is not licensed for reuse, modification, or distribution without permission. -->
 
-## 👥 Team
+## Team
 
 - Frontend
 - Backend
