@@ -1,4 +1,4 @@
-# WorkSync : AI-powered Employee Management System**
+# WorkSync : AI-powered Employee Management System
 
 WorkSync is a full stack employee management platform designed to streamline HR workflows with the help of AI driven insights. Built as a monorepo with a React frontend, an Express/Node backend and (planned) Python AI services.
 
